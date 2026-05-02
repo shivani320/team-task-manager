@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+* { box-sizing: border-box; }
+body, html, #root { margin: 0; min-height: 100%; }
+button, input, textarea, select { font: inherit; }
+
+.app-shell { display: flex; flex-direction: column; min-height: 100vh; }
+.navbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 2rem; background: #0f172a; color: white; }
+.navbar a { color: white; text-decoration: none; margin-right: 1rem; }
+.navbar nav { display: flex; gap: 1rem; }
+.navbar .user-area { display: flex; align-items: center; gap: 0.75rem; }
+.navbar button { border: none; padding: 0.5rem 0.9rem; border-radius: 0.5rem; cursor: pointer; background: #f97316; color: white; }
+
+.page-content { flex: 1; max-width: 1200px; width: 100%; margin: 1.5rem auto; padding: 0 1.5rem; }
+.auth-page, .dashboard-page, .projects-page, .project-detail-page { background: white; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 10px 35px rgba(15, 23, 42, 0.08); }
+.auth-page form, .create-card, .inline-form, .project-header, .section-grid { display: flex; flex-direction: column; gap: 0.75rem; }
+label { font-size: 0.95rem; font-weight: 600; }
+input, textarea, select { width: 100%; padding: 0.85rem 1rem; border: 1px solid #cbd5e1; border-radius: 0.75rem; background: #f8fafc; }
+textarea { min-height: 120px; resize: vertical; }
+button { border: none; color: white; background: #0ea5e9; padding: 0.9rem 1rem; border-radius: 0.75rem; cursor: pointer; transition: transform 0.15s ease; }
+button:hover { transform: translateY(-1px); }
+button.danger { background: #ef4444; }
+.error { color: #b91c1c; margin-top: 0.5rem; }
+.summary-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-bottom: 1.5rem; }
+.card { background: #eff6ff; border-radius: 1rem; padding: 1rem; }
+.tasks-list table, .tasks-table table { width: 100%; border-collapse: collapse; }
+.tasks-list th, .tasks-list td, .tasks-table th, .tasks-table td { padding: 0.8rem 0.75rem; border-bottom: 1px solid #e2e8f0; text-align: left; }
+.project-card { display: block; padding: 1rem; border-radius: 1rem; border: 1px solid #e2e8f0; text-decoration: none; color: inherit; background: white; margin-bottom: 1rem; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.project-card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); }
+.projects-header { display: grid; gap: 1.5rem; grid-template-columns: 1fr 320px; }
+.inline-form { flex-direction: row; gap: 0.75rem; align-items: flex-end; }
+.inline-form input { flex: 1; }
+
+@media (max-width: 900px) {
+  .navbar { flex-wrap: wrap; }
+  .projects-header, .section-grid { grid-template-columns: 1fr; }
+}
